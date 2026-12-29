@@ -1,0 +1,5 @@
+[functions.access-login]
+verify_jwt = false
+
+[functions.manage-access]
+verify_jwt = false

@@ -1,0 +1,9 @@
+{
+  "appId": "bf.bionex.globalstocks",
+  "appName": "BIONEX GLOBAL STOCKS",
+  "webDir": "dist",
+  "backgroundColor": "#07112d",
+  "android": {
+    "adjustMarginsForEdgeToEdge": "auto"
+  }
+}
