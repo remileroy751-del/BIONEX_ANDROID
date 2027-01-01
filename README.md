@@ -104,3 +104,10 @@ uniquement le profil BIONEX associé à un utilisateur déjà présent dans Supa
 Si l'application affiche `permission denied for table ...`, exécuter
 `supabase/CORRECTIF-PERMISSIONS-COMPLET.sql` dans Supabase → SQL Editor.
 RLS reste activé. Sur une nouvelle installation, `schema.sql` l'inclut déjà.
+
+
+## Version Android V4
+
+Exécuter `supabase/MISE-A-JOUR-V4.sql` une fois (inutile si déjà fait pour Windows).
+Déposer tout le contenu à la racine du dépôt, y compris le dossier `.github`.
+L'APK se compile à chaque push sur `main` ou `master` : Actions → Artifacts → BIONEX-GLOBAL-STOCKS-APK.

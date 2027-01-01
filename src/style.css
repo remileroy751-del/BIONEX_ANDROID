@@ -6,3 +6,9 @@
 
 /* BIONEX login feedback and disabled submit state */
 .login-card .notice{display:none;margin-top:14px;padding:11px 13px;border:1px solid #8d6d32;border-radius:8px;background:#392d16;color:#ffe2a0;text-align:left;font-size:12px;line-height:1.45}.login-card .notice.show{display:block}.primary:disabled{opacity:.65;cursor:wait}
+
+.terms-row{display:flex;gap:10px;align-items:flex-start;margin:14px 0;text-align:left}.terms-row input{width:18px;height:18px;flex:none;margin-top:2px}.terms-row label{display:inline;margin:0}.terms-row .link-button{display:inline;width:auto;padding:0;margin:0;text-decoration:underline}
+.terms-text{max-height:85vh;overflow:auto;text-align:left;line-height:1.5}.terms-text h2{font-size:17px}.terms-text table{width:100%;border-collapse:collapse;font-size:12px}.terms-text th,.terms-text td{border:1px solid #8a9ab5;padding:6px;text-align:left}
+.signatures{display:flex;justify-content:space-between;margin:30px 0 70px}
+@media print{.app-shell,.login-wrap{display:none!important}}
+.terms-text{display:block!important}

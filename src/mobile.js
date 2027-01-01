@@ -18,14 +18,14 @@ export async function shareFile(name, data, isBase64) {
   catch (e) { if (!/cancel/i.test(e.message)) throw e; }
 }
 
-export async function saveInvoicePng(number) {
-  const copy = document.querySelector('#invoice-print').cloneNode(true);
+export async function savePng(selector, name) {
+  const copy = document.querySelector(selector).cloneNode(true);
   copy.querySelectorAll('button,.tiny').forEach(n => n.remove());
   Object.assign(copy.style, { position: 'fixed', left: '-9999px', top: '0', width: '600px', maxHeight: 'none', overflow: 'visible' });
   document.body.appendChild(copy);
   try {
     const canvas = await html2canvas(copy, { scale: 2 });
-    await shareFile(`facture-${number}.png`, canvas.toDataURL('image/png').split(',')[1], true);
+    await shareFile(`${name}.png`, canvas.toDataURL('image/png').split(',')[1], true);
   } finally { copy.remove(); }
 }
 
